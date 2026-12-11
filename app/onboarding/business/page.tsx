@@ -79,8 +79,8 @@ const divisions: Division[] = [
     nameKo: '솔루션전략사업부',
     nameEn: 'Solution Strategy',
     images: [
-      { src: '/images/business/solution-chameleon.jpg', alt: 'CHAMELEON 자율주행 솔루션 데모' },
-      { src: '/images/business/solution-croms.jpg', alt: 'CROMS 로봇 관제 시스템 화면' },
+      { src: '/images/business/chameleon_new.jpg', alt: 'CHAMELEON 자율주행 솔루션 데모' },
+      { src: '/images/business/croms_new.png', alt: 'CROMS 로봇 관제 시스템 화면' },
     ],
     tags: ['CHAMELEON', 'CROMS', '플랫폼 솔루션 기획', 'SI'],
     summary: (
